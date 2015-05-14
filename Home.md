@@ -31,6 +31,12 @@ And to navigate to it:
 4. Type your database name in the input box at the top
 5. Click on 'Dump to database.tablename'
 
+# Wiki Contents
+
+1. [Intro](https://github.com/manticorp/CSVDump/wiki/Home) (this page)
+2. [Processors](https://github.com/manticorp/CSVDump/wiki/Processors)
+    1. [DB Processors](https://github.com/manticorp/CSVDump/wiki/DB-Processors)
+
 # Advanced Usage
 
 CSVDump includes a number of facilities to process your data before, during, and after it's being/been inserted
